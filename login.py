@@ -152,7 +152,7 @@ def show_login():
             st.markdown(
                 """
                 <div class='main-title'>
-                MedCare Pro
+                MediSync
                 </div>
                 """,
                 unsafe_allow_html=True
@@ -214,7 +214,7 @@ def show_login():
             color:#94a3b8;
             margin-top:20px;
             ">
-            © 2026 MedCare Pro Enterprise Edition
+            © 2026 MediSync Enterprise Edition
             </div>
             """,
             unsafe_allow_html=True
